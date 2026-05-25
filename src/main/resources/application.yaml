@@ -1,0 +1,9 @@
+
+spring:
+  application:
+    name: Assingment-Sring
+  threads:
+    virtual:
+      enabled: true
+server:
+  port: 9999
